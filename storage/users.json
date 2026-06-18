@@ -1,0 +1,14 @@
+{
+    "johndoe@gmail.com": {
+        "Username": "johnyice",
+        "Password": "12345",
+        "credentials": {
+            "twitter": {
+                "5069fb72-ef50-43d7-a9cd-7dfcc627fe26": {
+                    "username": "john doe",
+                    "password": "1234"
+                }
+            }
+        }
+    }
+}
